@@ -9,7 +9,7 @@
 
 :root {
   /* -- Color tokens -- */
-  --paper: #F3EBDD;      /* warm oat-cream page and component surfaces */
+  --paper: #FFFFFF;      /* white page and component surfaces */
   --card: #EDD2E1;       /* retained mauve token for reversible experiments; not currently used */
   --ink: #000000;        /* body text — black */
   --oxblood: #000000;    /* primary accent — black */
@@ -47,12 +47,7 @@ html {
 
 body {
   margin: 0;
-  background-image:
-    linear-gradient(rgba(243, 235, 221, 0.12), rgba(243, 235, 221, 0.12)),
-    url('../assets/decor/woven-dot-patchwork-v2.png');
-  background-position: center top;
-  background-repeat: repeat;
-  background-size: 900px auto;
+  background: var(--paper);
   color: var(--ink);
   font-family: var(--font-body);
   font-weight: 300;
@@ -78,10 +73,7 @@ a:hover { text-decoration: underline; }
   padding: 0 28px;
 }
 
-/* ---------- Quiet pattern ----------
-   Text reads best without a texture behind it, so the pattern is pushed
-   out to the margins everywhere and every block of copy sits on solid
-   warm cream. */
+/* ---------- White content frames ---------- */
 
 main .hero,
 main .section {

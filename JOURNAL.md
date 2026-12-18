@@ -783,3 +783,11 @@ the fact from git history alone (reverted work often leaves no trace in
   PDF clip).
 - **Git:** `design_experiment` and `main` are in sync as of the last
   commit in the log above.
+
+### 2026-12-17 — Return to a plain white background
+
+Replaced the woven-dot page background and its cream wash with solid white
+in the shared stylesheet. The shared paper color is now white as well,
+so the reading areas match the page. Kept the existing layout, borders
+and decorative assets. Updated the stylesheet URL on every page to avoid
+serving the old pattern from browser caches.
