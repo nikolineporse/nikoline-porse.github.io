@@ -948,3 +948,9 @@ The previous cover had already cropped off the bottom of the necklace.
 Replaced it with the full 1179 × 1620 photo. The `social-image-full`
 class fits this image inside the existing 4:5 frame on desktop and in
 the mobile thumbnail, leaving the other covers unchanged.
+
+### 2026-12-22 — Complete the ALVR post stats
+
+Added 4.3K views, 253 likes and 42 shares to “Wheat in 22 Karats”
+from Nikoline’s Instagram screenshot. All three ALVR posts now show
+the same metrics beneath their captions, separate from account totals.
