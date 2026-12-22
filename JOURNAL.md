@@ -810,3 +810,24 @@ running the gallery's Instagram. Nikoline chose the screen-time joke
 for the transition to her interests. Keep the five suitcases in both
 the move to New York and the closing line so the vintage-shopping
 callback lands.
+
+### 2026-12-22 — About photo placement study
+
+Compared three placements: alternating photos with the bio (Photo essay),
+one row above the copy (Photo strip) and overlapping prints beside the
+text (Scrapbook). The local draft uses Photo essay. The close-up sits
+by the greeting, the existing crosswalk portrait goes with the New York
+work paragraph and the childhood computer photo illustrates the screen-time
+joke. On smaller screens the computer photo follows “Well, most of it.”
+and precedes the vintage-shopping callback. Keep the five paragraphs
+unchanged while comparing layouts.
+
+The two new JPEGs are web copies with camera metadata removed. The
+original downloads and crosswalk portrait are unchanged. The comparison
+controls are for review only and aren't part of the website.
+
+Nikoline chose Photo essay and asked for slightly larger photos. The
+photo column grew from 32% to 37%, with the vertical crosswalk portrait
+capped at 304px instead of 264px. On smaller screens it grows from
+230px to 265px and the landscape shots can use 8px of padding per side.
+Keep all three photos uncropped and preserve the screen-time punchline.
