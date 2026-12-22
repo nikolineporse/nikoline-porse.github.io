@@ -799,3 +799,14 @@ the page background went white. Both now stay transparent, including
 when hovering or using the keyboard. A subtle white text shadow keeps
 the controls readable over dark photos without adding a box. Kept the
 existing tap targets, focus outline and swipe behavior.
+
+### 2026-12-22 — Shorter, first-person About bio
+
+Replaced the job-by-job recap with five paragraphs. The professional
+paragraph pairs Assouline's sales floor with Nikoline's Social Media
+Director role at Stacy McLaughlin Communications. A La Vieille Russie
+connects her earlier Financial Times placement to her current work
+running the gallery's Instagram. Nikoline chose the screen-time joke
+for the transition to her interests. Keep the five suitcases in both
+the move to New York and the closing line so the vintage-shopping
+callback lands.
