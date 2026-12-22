@@ -791,3 +791,11 @@ in the shared stylesheet. The shared paper color is now white as well,
 so the reading areas match the page. Kept the existing layout, borders
 and decorative assets. Updated the stylesheet URL on every page to avoid
 serving the old pattern from browser caches.
+
+### 2026-12-22 — Remove tan boxes from Work galleries
+
+The gallery arrows and photo count still had their own tan fills after
+the page background went white. Both now stay transparent, including
+when hovering or using the keyboard. A subtle white text shadow keeps
+the controls readable over dark photos without adding a box. Kept the
+existing tap targets, focus outline and swipe behavior.
