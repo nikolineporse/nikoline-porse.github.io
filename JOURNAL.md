@@ -981,3 +981,14 @@ The desktop photo column stops at 450px for the 900px-wide street photos.
 The close-up has a 2256 × 1500 high-density copy from the camera original,
 since its landscape frame needs more pixels to fill a portrait crop.
 The About page keeps its smaller copy. No autoplay or video is included.
+
+### 2026-12-22 — Auto-rotating portraits and 90-day reporting
+
+The homepage now fades between the three portraits every two seconds.
+The photos rotate without controls or a shaded overlay. Reduced motion
+keeps the portrait still, and rotation stops while the page is hidden.
+
+Both Instagram Performance tabs now show only Sep 23 – Dec 21, 2026.
+Nikoline confirmed she started on ALVR's Instagram in late September,
+so the engagement starts in September 2026. The note now covers growth only.
+The six individual post summaries are separate from the account metrics.
