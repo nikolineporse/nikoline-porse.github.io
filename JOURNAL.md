@@ -901,3 +901,37 @@ The cover and “Watch Reel” link to the original Instagram post without
 the sharing parameters. The three previews sit in one row above 720px.
 Tablet layouts put dates below links so the titles line up. Phone
 layouts keep the single column, newest first.
+
+### 2026-12-22 — A La Vieille Russie Instagram overview (draft)
+
+Started a separate case study at `social-media.html#a-la-vieille-russie`
+for Nikoline’s management of the gallery’s own account. The introduction
+connects her Financial Times placement to her current creative direction,
+shooting, editing and publishing. The World Diamond Day collaboration
+stays in SMC’s selection. Wait for the gallery account’s start date,
+preferred role title, work samples and dated Insights before filling
+out the rest. Do not reuse the agency’s dates or performance figures.
+
+### 2026-12-22 — Tabbed Instagram case studies and ALVR launch
+
+The approved tabbed layout replaces the stacked draft above. A La Vieille
+Russie opens first, with the October 2026 start date and a description of
+Nikoline’s creative direction and Instagram management. Switching between
+clients preserves the current section: What I've Created, Performance or
+The Approach. Original SMC links such as `#selected-content` and
+`#performance` still select the agency. Keep those IDs stable.
+
+Keep the three panels in matching order in both articles in
+`social-media.html`. Only this page loads `js/social-media.js`, which
+builds keyboard-accessible tabs from the headings. Without it, all sections
+remain in reading order. At 640px and below, tapping a thumbnail selects
+one caption and its Instagram link. Wider screens show all three together.
+
+The ALVR gallery uses the wheat brooch in place of the second hand shot,
+the Victorian garnets and the Georgian ring, newest first. The three
+local covers live in `assets/social/`; no dashboard screenshots are needed.
+The two posts with supplied engagement counts show them below the caption.
+ALVR leads with Nov 22 – Dec 21 (67,832 views, +74.5%). Its expandable
+90-day view includes September, before Nikoline took over. SMC keeps its
+own 90-day results and optional 30-day breakdown. Update the dates and
+comparison copy with the numbers when refreshing either account.
