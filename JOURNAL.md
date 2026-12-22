@@ -954,3 +954,16 @@ the mobile thumbnail, leaving the other covers unchanged.
 Added 4.3K views, 253 likes and 42 shares to “Wheat in 22 Karats”
 from Nikoline’s Instagram screenshot. All three ALVR posts now show
 the same metrics beneath their captions, separate from account totals.
+
+### 2026-12-22 — SMC post stats and Maison Gerard Reel cover
+
+Matched ALVR’s views, likes and shares beneath all three SMC captions.
+The exact counts come from the supplied Insights summaries for Maison
+Gerard, Donzella and World Diamond Day. Both Reels were crossposted to
+Facebook, so the summaries are not labeled as Instagram-only views.
+No account totals or ALVR post stats changed.
+
+Replaced the Maison Gerard cover with Nikoline’s photo of the green
+glass sculpture and looping light. The existing `social-image-full`
+style shows the entire image in the gallery and phone thumbnail.
+Only the cover belongs in the site assets, not the Insights screenshots.
