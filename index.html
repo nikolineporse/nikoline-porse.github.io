@@ -14,7 +14,7 @@
 <meta name="twitter:title" content="Nikoline Porse — Public Relations &amp; Communications">
 <meta name="twitter:description" content="Media relations, event execution, social content and client strategy by Nikoline Porse.">
 <meta name="twitter:image" content="https://nikoline.com/assets/og.png">
-<link rel="stylesheet" href="css/style.css?v=20261222-connect">
+<link rel="stylesheet" href="css/style.css?v=20261222-photo-essay">
 </head>
 <body class="page-home">
 
@@ -35,14 +35,29 @@
 </header>
 
 <main>
-  <section class="hero hero-centered">
+  <section class="hero home-essay">
     <div class="wrap">
-      <p class="hero-eyebrow reveal">Press · Content · Client Strategy</p>
-      <p class="hero-sub reveal">Experience pitching media, executing events, creating content, and cultivating the kind of client relationships that actually last. Drawn to brands with a strong point of view and a story worth telling.</p>
-      <div class="cta-row reveal">
+      <div class="home-portraits" role="group" aria-roledescription="carousel" aria-label="Portraits of Nikoline Porse">
+        <div aria-live="polite">
+          <img src="assets/about/nikoline-porse-portrait-nyc-facing-camera.jpg" width="900" height="1200" fetchpriority="high" alt="Nikoline looking back at the camera on a New York City crosswalk">
+          <img src="assets/about/nikoline-porse-portrait-nyc.jpg" width="900" height="1200" fetchpriority="low" alt="Nikoline crossing Madison Avenue in denim and black boots" hidden>
+          <img src="assets/about/nikoline-porse-denim-portrait.jpg" srcset="assets/about/nikoline-porse-denim-portrait@2x.jpg 2x" width="1128" height="750" fetchpriority="low" alt="Close-up of Nikoline looking up in the sunlight" hidden>
+        </div>
+        <div class="portrait-controls" hidden>
+          <button type="button" aria-label="Show portrait 1, looking back" aria-pressed="true"></button>
+          <button type="button" aria-label="Show portrait 2, walking in New York" aria-pressed="false"></button>
+          <button type="button" aria-label="Show portrait 3, denim close-up" aria-pressed="false"></button>
+        </div>
+      </div>
+      <div class="home-intro">
+        <p class="hero-eyebrow">Press · Content · Client Strategy</p>
+        <p>Experience pitching media, executing events, creating content, and cultivating the kind of client relationships that actually last.</p>
+        <p><em>Drawn to brands with a strong point of view and a story worth telling.</em></p>
         <a class="btn btn-primary" href="work.html">View My Work</a>
-        <a class="btn btn-ghost" href="assets/nikoline-porse-resume.pdf?v=20260917-social-media-director">Download Resume</a>
-        <a class="btn btn-ghost" href="contact.html">Get in Touch</a>
+        <div class="home-links">
+          <a href="assets/nikoline-porse-resume.pdf?v=20260917-social-media-director">Download Resume</a>
+          <a href="contact.html">Get in Touch</a>
+        </div>
       </div>
     </div>
   </section>
@@ -106,5 +121,6 @@
 </footer>
 
 <script src="js/main.js"></script>
+<script src="js/home.js"></script>
 </body>
 </html>

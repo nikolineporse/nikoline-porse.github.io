@@ -967,3 +967,17 @@ Replaced the Maison Gerard cover with Nikoline’s photo of the green
 glass sculpture and looping light. The existing `social-image-full`
 style shows the entire image in the gallery and phone thumbnail.
 Only the cover belongs in the site assets, not the Insights screenshots.
+
+### 2026-12-22 — Personal photo essay on the homepage
+
+Nikoline chose the split portrait and introduction over the triptych and
+moving editorial. Keep the three photos manual: start with the crosswalk
+portrait facing the camera, then the walking shot and the denim close-up.
+The bars, arrow keys and horizontal swipes change photos. The first photo
+and links remain available without JavaScript. On phones the photo sits
+above the introduction and the homepage masthead fits on one line.
+
+The desktop photo column stops at 450px for the 900px-wide street photos.
+The close-up has a 2256 × 1500 high-density copy from the camera original,
+since its landscape frame needs more pixels to fill a portrait crop.
+The About page keeps its smaller copy. No autoplay or video is included.
