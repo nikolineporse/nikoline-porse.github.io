@@ -834,6 +834,7 @@ nav.masthead-nav a[aria-current="page"] {
   object-fit: cover;
 }
 
+.social-portfolio .social-image-full { object-fit: contain; }
 .social-content-card img { margin-bottom: 14px; }
 .social-content-card a:hover { text-decoration: none; }
 

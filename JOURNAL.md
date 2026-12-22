@@ -935,3 +935,16 @@ ALVR leads with Nov 22 – Dec 21 (67,832 views, +74.5%). Its expandable
 90-day view includes September, before Nikoline took over. SMC keeps its
 own 90-day results and optional 30-day breakdown. Update the dates and
 comparison copy with the numbers when refreshing either account.
+
+### 2026-12-22 — Simplify the Social Media headers
+
+Removed the numbered “Case Study · Instagram” labels from both client
+panels. Each now starts with the client’s name. Keep the shared
+`credential-access` styling for post links and dates.
+
+### 2026-12-22 — Show the complete Victorian garnet set
+
+The previous cover had already cropped off the bottom of the necklace.
+Replaced it with the full 1179 × 1620 photo. The `social-image-full`
+class fits this image inside the existing 4:5 frame on desktop and in
+the mobile thumbnail, leaving the other covers unchanged.
