@@ -845,3 +845,59 @@ original footer because the main section already has all four links.
 The footer is static HTML on each page. Keep its links in sync with
 Contact and update the PDF version on all six pages when replacing
 the resume. Existing page-specific calls to action are unchanged.
+
+### 2026-12-22 — Stacy McLaughlin Communications on Instagram
+
+Updated the Social Media case study using two Instagram Insights screenshots.
+The September 23 – December 21 snapshot covers 90 days: 69,585 views
+(+30.4%), 3,543 followers (+1.8%) and a net gain of 60 followers.
+Both comparisons are Instagram’s own figures against September 22, not
+changes calculated from the previous portfolio entry. The separate
+November 22 – December 21 breakdown covers 30 days: 14,287 views and
+3,668 viewers. The counts for posts, Stories and Reels are rounded views
+across each format. Keep the reporting periods explicit and replace the
+figures as a set rather than carrying old engagement or reach numbers
+forward. The dashboard screenshots themselves stay out of the site.
+
+Replaced the three placeholders with two linked examples, newest first.
+The Maison Gerard Reel uses its public cover and the Donzella carousel
+uses Nikoline’s supplied cover. Both previews live in `assets/social/`
+so the page can show the work without loading Instagram embeds. The
+original posts and agency profile open on Instagram. Keep the photo
+and story credits with the carousel. Add a Story only when one is
+available. Individual Insights are needed for engagement numbers and
+a ranking for the same period before calling either a top performer.
+The older weekly viewer claim on Home and Experience is a separate
+measure; these screenshots do not verify it.
+
+Nikoline confirmed she started working on SMC’s Instagram in September
+2025, during her internship. The case study uses that date for the
+engagement and labels Social Media Director as her current role. Home
+and Experience retain April 2026 as the start of the director contract.
+
+Removed the 01–04 labels from “What I Own” and “The Approach” on Social
+Media. The cards now start with their headings and the process steps
+align with the introductory text, without a reserved number column.
+
+### 2026-12-22 — Lead the social case study with the work
+
+Shortened the introduction and moved the Reel and carousel directly
+after the SMC profile, before Performance. “What I've Created” echoes
+the first-person headings on Work. Keep the existing `#selected-content`
+and `#performance` links intact even if the headings change again.
+
+Combined “What I Own” and “The Approach” into one unnumbered section
+after the results. The four columns cover planning, format selection,
+production and credits. They stack on phones. If the featured posts
+change, check “Choose the Format” too: it explains the difference
+between the Maison Gerard walkthrough and the Donzella carousel.
+
+### 2026-12-22 — World Diamond Day at A La Vieille Russie
+
+Added the April 8, 2026 collaboration with SMC to “What I've Created”,
+after the two fall posts. Nikoline supplied the Howard & Co. sunburst
+brooch photo as the cover. The web copy is `assets/social/alvr-world-diamond-day.jpg`.
+The cover and “Watch Reel” link to the original Instagram post without
+the sharing parameters. The three previews sit in one row above 720px.
+Tablet layouts put dates below links so the titles line up. Phone
+layouts keep the single column, newest first.
