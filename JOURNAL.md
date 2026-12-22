@@ -831,3 +831,17 @@ photo column grew from 32% to 37%, with the vertical crosswalk portrait
 capped at 304px instead of 264px. On smaller screens it grows from
 230px to 265px and the landscape shots can use 8px of padding per side.
 Keep all three photos uncropped and preserve the screen-time punchline.
+
+### 2026-12-22 — Turn the footer into a contact invitation
+
+Replaced the name, title and location line on every page except Contact with
+“Let’s connect,” a clickable email address, LinkedIn and Instagram links
+and a “View Resume (PDF)” button. The footer keeps the black frame and
+uses the same script as the section headings. It sits in one row on
+desktop and stacks on smaller screens, with the email above the two
+social links on phones. No phone number is included. Contact keeps its
+original footer because the main section already has all four links.
+
+The footer is static HTML on each page. Keep its links in sync with
+Contact and update the PDF version on all six pages when replacing
+the resume. Existing page-specific calls to action are unchanged.

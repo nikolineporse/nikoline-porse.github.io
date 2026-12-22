@@ -1121,21 +1121,69 @@ footer.site-footer .wrap {
   padding: 26px 32px 24px;
 }
 
-@media (max-width: 640px) {
-  footer.site-footer {
-    padding: 0 4% 28px;
-  }
-  footer.site-footer .wrap {
-    padding: 20px 22px 20px;
-  }
-}
-
 footer.site-footer p {
   font-family: var(--font-mono);
   font-size: 0.72rem;
   letter-spacing: 0.05em;
   color: var(--slate);
   margin: 0;
+}
+
+footer.site-footer .footer-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  text-align: center;
+  padding-top: 24px;
+}
+
+.site-footer h2 {
+  font: 400 1.65rem/1.6 var(--font-script);
+  margin: 0;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0 26px;
+}
+
+.footer-links a {
+  padding: 9px 0;
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+  overflow-wrap: anywhere;
+}
+
+.footer-links a:hover {
+  text-decoration-thickness: 2px;
+}
+
+@media (max-width: 1000px) {
+  .footer-cta {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 640px) {
+  footer.site-footer {
+    padding: 0 4% 28px;
+  }
+  footer.site-footer .wrap {
+    padding: 20px 22px;
+  }
+  footer.site-footer .footer-cta {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 540px) {
+  .footer-links a:first-child {
+    flex-basis: 100%;
+  }
 }
 
 /* ---------- Reveal on scroll ---------- */
